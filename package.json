@@ -1,0 +1,15 @@
+{
+  "name": "rescue-bot",
+  "version": "1.0.0",
+  "description": "Dual-chain BTC and ETH rescue bot",
+  "main": "rescue_eth.js",
+  "scripts": {
+    "start": "node rescue_eth.js"
+  },
+  "dependencies": {
+    "@flashbots/ethers-provider-bundle": "^6.0.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.1",
+    "winston": "^3.13.1"
+  }
+}
